@@ -14,6 +14,16 @@ residual torque the human muscles must supply.
 
 ## Features
 
+
+
+https://github.com/user-attachments/assets/bee463a8-f964-47ef-8b3c-79f2d3db949b
+
+
+
+https://github.com/user-attachments/assets/3aa0dca9-c1b3-4d00-85d2-7166357a40cd
+
+
+
 - **URDF-driven kinematics** — a single source of truth (`arm_shoulder_elbow.urdf`)
   drives both this simulator and an optional NVIDIA Isaac Sim bridge, so the
   kinematic chain is guaranteed to match between the two.
@@ -119,6 +129,10 @@ industrial tool. Notable simplifications (documented in full in
 ## License
 
 This project is licensed under the MIT License — see [LICENSE](LICENSE) for details.
+
+
+
+
 
 ## Author
 
